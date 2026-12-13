@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Peg Resonance</string>
+    <string name="app_title">PEG RESONANCE</string>
+
+    <string name="splash_subtitle">PHASE LOCKED PLINKO LAB</string>
+    <string name="splash_status">CALIBRATING OSCILLATORS</string>
+
+    <string name="action_play">PLAY</string>
+    <string name="action_drop">DROP</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="action_menu">MENU</string>
+    <string name="action_trace">TRACE</string>
+    <string name="action_close">CLOSE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_first">FIRST</string>
+    <string name="action_prev">PREV</string>
+    <string name="action_next">NEXT</string>
+    <string name="action_last">LAST</string>
+    <string name="action_run_frames">RUN FRAMES</string>
+    <string name="action_hold_frames">HOLD FRAMES</string>
+    <string name="action_new_drop">NEW DROP</string>
+
+    <string name="menu_hint">SET THE PHASE. CHANGE ONLY THE TICK.</string>
+    <string name="menu_levels">LEVELS</string>
+    <string name="menu_levels_caption">%1$d RESONANCE GRIDS</string>
+    <string name="menu_trace">TRACE</string>
+    <string name="menu_trace_caption">LAST RELEASE TICK %1$d</string>
+    <string name="menu_trace_empty">NO RELEASE RECORDED</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_grid">GRID</string>
+    <string name="stat_charge">CHARGE</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_resonance">RESONANCE</string>
+    <string name="stat_peak">PEAK</string>
+
+    <string name="fmt_progress">%1$d / %2$d</string>
+    <string name="fmt_charges">%1$d/%2$d</string>
+    <string name="fmt_resonance">x%1$.1f</string>
+    <string name="fmt_two_digits">%1$02d</string>
+
+    <string name="readout_grid">GRID %1$02d</string>
+    <string name="readout_seed">SEED %1$d</string>
+    <string name="readout_phase">PHASE %1$d DEG</string>
+    <string name="readout_tick">TICK %1$d</string>
+    <string name="deg_short">%1$d DEG</string>
+
+    <string name="tick_minus">TICK -1</string>
+    <string name="tick_plus">TICK +1</string>
+    <string name="game_hint">DIAL A PHASE, PICK A TICK, RELEASE THE ORB</string>
+    <string name="drift_warning">DRIFT %1$d / %2$d</string>
+    <string name="auto_release">AUTO RELEASE</string>
+    <string name="calibrating">GENERATING GRID</string>
+
+    <string name="verdict_locked">RESONANCE LOCKED</string>
+    <string name="verdict_depleted">CHARGE DEPLETED</string>
+    <string name="verdict_drift">PHASE DRIFT</string>
+    <string name="result_subline">GRID %1$02d - EXITS %2$d / %3$d</string>
+    <string name="result_progress">GRIDS CLEARED %1$d / %2$d - GATES SEALED %3$d</string>
+    <string name="bonus_harmonic">HARMONIC +%1$d</string>
+    <string name="bonus_clear">GRID CLEAR +%1$d</string>
+    <string name="unlocked_next">GRID %1$02d UNLOCKED</string>
+
+    <string name="trace_title">TRACE</string>
+    <string name="trace_stamp">GRID %1$02d - PHASE %2$d - TICK %3$d</string>
+    <string name="trace_frame">FRAME %1$03d / %2$03d</string>
+    <string name="trace_orb">ORB X %1$.1f Y %2$.1f</string>
+    <string name="trace_vy">VY %1$+.2f</string>
+    <string name="trace_resonance">RESONANCE x%1$.2f</string>
+    <string name="trace_empty_title">NO RELEASE RECORDED YET</string>
+    <string name="trace_empty_body">SEND AN ORB DOWN THE BOARD TO CAPTURE FRAMES</string>
+
+    <string name="level_ready">READY</string>
+    <string name="level_locked">CLEAR GRID %1$02d FIRST</string>
+    <string name="level_cleared">%1$d / %2$d CLEARED</string>
+    <string name="level_hint">PICK AN UNLOCKED RESONANCE GRID</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_snap">PHASE SNAP</string>
+    <string name="settings_ghost">GHOST TRAJECTORY</string>
+    <string name="settings_speed">FRAME SPEED</string>
+    <string name="snap_coarse">15 DEG</string>
+    <string name="snap_fine">5 DEG</string>
+    <string name="snap_free">FREE</string>
+    <string name="speed_quarter">0.25X</string>
+    <string name="speed_half">0.5X</string>
+    <string name="speed_full">1X</string>
+
+    <string name="rules_title">GAME RULES</string>
+    <string name="rules_step_one">1 DIAL A PHASE</string>
+    <string name="rules_body_one">Every peg rides one shared wave. A cyan ring means the peg is rising and will throw the orb up.</string>
+    <string name="rules_step_two">2 PICK A RELEASE TICK</string>
+    <string name="rules_body_two">A grey ring means the peg is falling and swallows the bounce. The tick decides which half you meet.</string>
+    <string name="rules_step_three">3 SEAL ALL THREE GATES</string>
+    <string name="rules_body_three">The phase locks after the first release. Only the tick changes. Magenta pegs are dampers.</string>
+    <string name="rules_footer">FIVE CHARGES PER GRID - TWO MISSES IN A ROW END THE RUN</string>
+
+    <string name="pause_title">OSCILLATORS HELD</string>
+    <string name="pause_charges">CHARGES LEFT %1$d</string>
+
+    <string name="state_locked">locked</string>
+    <string name="state_disabled">disabled</string>
+    <string name="state_dropping">orb in flight</string>
+    <string name="state_phase_preview">phase %1$d degrees</string>
+
+    <string name="cd_logo">Peg Resonance emblem</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_rules">Open game rules</string>
+    <string name="cd_home">Back to menu</string>
+    <string name="cd_pause">Hold the oscillators</string>
+    <string name="cd_exits">Marked exit gates</string>
+
+    <string name="grid_calibration">CALIBRATION</string>
+    <string name="grid_standing_wave">STANDING WAVE</string>
+    <string name="grid_node_drift">NODE DRIFT</string>
+    <string name="grid_quarter_beat">QUARTER BEAT</string>
+    <string name="grid_harmonic_cascade">HARMONIC CASCADE</string>
+    <string name="grid_phase_mirror">PHASE MIRROR</string>
+    <string name="grid_damped_array">DAMPED ARRAY</string>
+    <string name="grid_split_crest">SPLIT CREST</string>
+    <string name="grid_narrow_band">NARROW BAND</string>
+    <string name="grid_twin_gates">TWIN GATES</string>
+    <string name="grid_null_point">NULL POINT</string>
+    <string name="grid_full_resonance">FULL RESONANCE</string>
+</resources>
